@@ -1,0 +1,14 @@
+/*
+<dict>
+<key>NSExtension</key>
+<dict>
+<key>NSExtensionAttributes</key>
+<dict>
+<key>NSExtensionPointName</key>
+<string>com.apple.broadcast-services-upload</string>
+</dict>
+<key>NSExtensionPrincipalClass</key>
+<string>$(PRODUCT_MODULE_NAME).SampleHandler</string>
+</dict>
+</dict>
+*/
